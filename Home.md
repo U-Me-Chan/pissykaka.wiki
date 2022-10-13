@@ -228,7 +228,7 @@ sage         | boolean  |    false       |      -     | Указывается �
 }
 ```
 
-## DELETE /post/:id?password=<urlencoded-params>
+## DELETE /post/:id
 
 Удаляет пост/тред
 
